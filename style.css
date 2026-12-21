@@ -16,7 +16,7 @@
 }
 
 body {
-  background: #1E40AF;
+  background: linear-gradient(#1e40af 25%, #3b82f6 70%);
   color: #1f2024;
   min-height: 100vh;
   display: flex;
@@ -27,7 +27,7 @@ body {
   display: flex;
   justify-content: space-between;
   padding: 20px 40px;
-  background: #172554;
+  background: linear-gradient(#172554 70%, #1e40af);
   border-bottom: 3px solid #0F172A;
 }
 
@@ -43,15 +43,16 @@ body {
 }
 
 .btn-level {
-  background: #ebebf5;
-  color: #4a4b65;
-  font-weight: bold;
+  background: #FFE35B;
+  color: #000000;
+  font-weight: 500;
+  border: 2px solid #000000;
   padding: 8px 16px;
 }
 
 .btn-records {
-  background: #fff;
-  border: 1px solid #e2e4ec;
+  background: #FFE35B;
+  border: 2px solid #000000;
   padding: 8px 20px;
 }
 
